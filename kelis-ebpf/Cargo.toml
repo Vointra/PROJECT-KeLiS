@@ -1,0 +1,17 @@
+[package]
+name = "kelis-ebpf"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+kelis-common = { path = "../kelis-common" }
+
+aya-ebpf = { workspace = true }
+aya-log-ebpf = { workspace = true }
+
+[build-dependencies]
+which = { workspace = true }
+
+[[bin]]
+name = "kelis"
+path = "src/main.rs"
